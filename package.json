@@ -23,7 +23,7 @@
 		"file-saver": "^2.0.5",
 		"moment": "^2.31.0",
 		"nes.css": "^2.3.0",
-		"papaparse": "^5.7.0",
+		"papaparse": "^5.7.1",
 		"react": "^19.3.0",
 		"react-countup": "^6.5.3",
 		"react-dom": "^19.3.0"
